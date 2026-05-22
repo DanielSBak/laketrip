@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YTH Lake Trip - Registration</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap');
+
+        :root {
+            --bg-color: #0b132b;
+            --card-bg: #1c2541;
+            --accent: #ffca28;
+            --text-main: #ffffff;
+            --text-muted: #a1a1aa;
+        }
+
+        * { 
+            margin: 0; 
+            padding: 0; 
+            box-sizing: border-box; 
+            font-family: 'Montserrat', sans-serif; 
+        }
+
+        body { 
+            background-color: var(--bg-color); 
+            color: var(--text-main); 
+            line-height: 1.6; 
+            padding-bottom: 50px; 
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #3a506b, #0b132b);
+            text-align: center; 
+            padding: 80px 20px;
+            border-bottom: 4px solid var(--accent);
+        }
+
+        .hero h1 { 
+            font-size: 4rem; 
+            font-weight: 900; 
+            text-transform: uppercase; 
+            letter-spacing: 2px; 
+            line-height: 1; 
+        }
+
+        .hero h2 { 
+            color: var(--accent); 
+            font-size: 1.2rem; 
+            margin-top: 15px; 
+            font-weight: 700; 
+            letter-spacing: 1px;
+        }
+
+        .container { 
+            max-width: 800px; 
+            margin: 0 auto; 
+            padding: 20px; 
+        }
+
+        .info-grid { 
+            display: grid; 
+            grid-template-columns: 1fr 1fr; 
+            gap: 20px; 
+            margin-top: -40px; 
+        }
+
+        @media(max-width: 600px) { 
+            .info-grid { grid-template-columns: 1fr; } 
+            .hero h1 { font-size: 3rem; }
+        }
+
+        .card { 
+            background: var(--card-bg); 
+            padding: 30px; 
+            border-radius: 16px; 
+            box-shadow: 0 10px 20px rgba(0,0,0,0.4); 
+        }
+
+        .card h3 { 
+            color: var(--accent); 
+            margin-bottom: 15px; 
+            font-size: 1.4rem; 
+            border-bottom: 1px solid rgba(255,255,255,0.1); 
+            padding-bottom: 10px; 
+        }
+
+        .card ul { list-style: none; }
+        
+        .card li { 
+            margin-bottom: 12px; 
+            display: flex; 
+            align-items: start; 
+            font-size: 0.95rem;
+        }
+
+        .card li span { margin-right: 12px; font-size: 1.2rem; }
+
+        .form-section { 
+            background: var(--card-bg); 
+            padding: 40px; 
+            border-radius: 16px; 
+            margin-top: 40px; 
+            box-shadow: 0 10px 20px rgba(0,0,0,0.4); 
+        }
+
+        .form-section h3 { 
+            text-align: center; 
+            font-size: 2rem; 
+            margin-bottom: 25px; 
+            color: var(--accent); 
+        }
+
+        form { 
+            display: flex; 
+            flex-direction: column; 
+            gap: 20px; 
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        label { 
+            font-weight: 700; 
+            font-size: 0.9rem; 
+            color: var(--text-muted); 
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        input, select { 
+            padding: 15px; 
+            border-radius: 10px; 
+            border: 2px solid transparent; 
+            background: #2a365c; 
+            color: white; 
+            font-size: 1rem; 
+            transition: border-color 0.3s;
+        }
+
+        input:focus, select:focus { 
+            outline: none;
+            border-color: var(--accent); 
+        }
+
+        button {
+            margin-top: 15px; 
+            background-color: var(--accent); 
+            color: #0b132b;
+            font-weight: 900; 
+            font-size: 1.2rem; 
+            padding: 18px; 
+            border: none;
+            border-radius: 10px; 
+            cursor: pointer; 
+            transition: transform 0.2s, box-shadow 0.2s;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        button:hover { 
+            transform: translateY(-3px); 
+            box-shadow: 0 10px 15px rgba(255, 202, 40, 0.2);
+        }
+
+        .footer-note { 
+            text-align: center; 
+            margin-top: 25px; 
+            font-size: 0.85rem; 
+            color: var(--text-muted); 
+        }
+    </style>
+</head>
+<body>
+
+    <header class="hero">
+        <h1>YTH Lake Trip</h1>
+        <h2>MAY 30 • SADLERS CREEK PARK</h2>
+    </header>
+
+    <div class="container">
+        <div class="info-grid">
+            <div class="card">
+                <h3>Schedule</h3>
+                <ul>
+                    <li><span>🗓️</span> 11:00am - 2:00pm | Free time</li>
+                    <li><span>🍔</span> 2:00pm | Lunch</li>
+                    <li><span>⏱️</span> 2:00pm - 5:00pm | Free time</li>
+                    <li><span>🎸</span> 5:00pm | Evening program / worship</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>Details</h3>
+                <ul>
+                    <li><span>✅</span> Parking is $3 per car - carpooling is recommended as parking is not guaranteed!</li>
+                    <li><span>🍔</span> Lunch is on us! Pay for parking only - bring snacks with you!</li>
+                    <li><span>🎯</span> Volleyball, spike ball, just hanging around.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="form-section">
+            <h3>Registration</h3>
+            
+            <form action="https://formspree.io/f/mqejqozp" method="POST">
+                
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" placeholder="(123) 456-7890" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="transport">Transportation (Carpooling)</label>
+                    <select id="transport" name="transport" required>
+                        <option value="" disabled selected>Select an option...</option>
+                        <option value="need_ride">I need a ride</option>
+                        <option value="driving_have_space">I am driving and have extra seats</option>
+                        <option value="driving_full">I am driving, but my car is full</option>
+                    </select>
+                </div>
+
+                <button type="submit">Register Now</button>
+            </form>
+            <p class="footer-note">* Registration is required so we can get an accurate headcount for lunch.</p>
+        </div>
+    </div>
+
+</body>
+</html>
