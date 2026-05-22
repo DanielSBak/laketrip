@@ -96,6 +96,48 @@
 
         .card li span { margin-right: 12px; font-size: 1.2rem; }
 
+        /* Styles for the new Location Card */
+        .location-card {
+            grid-column: 1 / -1; 
+            text-align: center;
+        }
+
+        .location-card p {
+            margin-bottom: 20px;
+            font-size: 1.1rem;
+            color: var(--text-main);
+        }
+
+        .map-links {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .map-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 12px 25px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 0.95rem;
+            transition: transform 0.2s, box-shadow 0.2s;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        
+        .map-btn:hover {
+            transform: translateY(-3px);
+        }
+
+        .map-btn.apple { background: #000000; color: #ffffff; box-shadow: 0 5px 15px rgba(0,0,0,0.3); }
+        .map-btn.google { background: #ffffff; color: #000000; box-shadow: 0 5px 15px rgba(255,255,255,0.2); }
+        .map-btn.waze { background: #33ccff; color: #000000; box-shadow: 0 5px 15px rgba(51, 204, 255, 0.2); }
+
         .form-section { 
             background: var(--card-bg); 
             padding: 40px; 
@@ -199,6 +241,16 @@
                     <li><span>🍔</span> Lunch is on us! Pay for parking only - bring snacks with you!</li>
                     <li><span>🎯</span> Volleyball, spike ball, just hanging around.</li>
                 </ul>
+            </div>
+
+            <div class="card location-card">
+                <h3>Location</h3>
+                <p><strong>Sadlers Creek State Park</strong><br>940 Sadlers Creek Rd, Anderson, SC 29626</p>
+                <div class="map-links">
+                    <a href="https://maps.apple.com/?daddr=940+Sadlers+Creek+Rd,+Anderson,+SC+29626" target="_blank" class="map-btn apple">🍎 Apple Maps</a>
+                    <a href="https://www.google.com/maps/dir/?api=1&destination=940+Sadlers+Creek+Rd,+Anderson,+SC+29626" target="_blank" class="map-btn google">📍 Google Maps</a>
+                    <a href="https://waze.com/ul?ll=34.4218473,-82.8198338&navigate=yes" target="_blank" class="map-btn waze">🚗 Waze</a>
+                </div>
             </div>
         </div>
 
