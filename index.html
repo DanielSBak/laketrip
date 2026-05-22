@@ -30,9 +30,11 @@
         }
 
         .hero {
-            background: linear-gradient(135deg, #3a506b, #0b132b);
+            /* Градієнт поверх картинки, щоб текст залишався читабельним */
+            background: linear-gradient(rgba(11, 19, 43, 0.65), rgba(11, 19, 43, 0.85)), 
+                        url('lake_satellite.jpg') center/cover no-repeat;
             text-align: center; 
-            padding: 80px 20px;
+            padding: 120px 20px;
             border-bottom: 4px solid var(--accent);
         }
 
@@ -42,6 +44,7 @@
             text-transform: uppercase; 
             letter-spacing: 2px; 
             line-height: 1; 
+            text-shadow: 0 4px 10px rgba(0,0,0,0.5);
         }
 
         .hero h2 { 
@@ -50,6 +53,7 @@
             margin-top: 15px; 
             font-weight: 700; 
             letter-spacing: 1px;
+            text-shadow: 0 2px 5px rgba(0,0,0,0.5);
         }
 
         .container { 
@@ -96,7 +100,6 @@
 
         .card li span { margin-right: 12px; font-size: 1.2rem; }
 
-        /* Styles for the new Location Card */
         .location-card {
             grid-column: 1 / -1; 
             text-align: center;
